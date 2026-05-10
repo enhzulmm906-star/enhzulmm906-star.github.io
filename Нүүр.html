@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дорнод аймгийн Барилгачдын Холбоо</title>
+    <link rel="stylesheet" href="Нүүр2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="logo-container">
+            <img src="high_quality_image-removebg-preview.png" alt="Дорнод аймгийн Барилгачдын Холбоо Лого" class="main-logo">
+            <div class="logo-text">
+                <h1>ДОРНОД АЙМГИЙН</h1>
+                <p>БАРИЛГАЧДЫН ХОЛБОО</p>
+            </div>
+        </div>
+        <div class="contact-info">
+            <div class="info-item">
+                <i class="fas fa-phone-alt"></i>
+                <span>+(976) 7011 1515</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-phone-alt"></i>
+                <span>+(976) 9444 4173</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@mnca.mn</span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="Нүүр.html">Нүүр</a></li>
+            <li><a href="Бидний тухай.html">Бидний тухай</a></li>
+            <li><a href="Мэдээ мэдээлэл.html">Мэдээ, мэдээлэл</a></li>
+            <li><a href="Бүтээгдхүүн.html">Бүтээгдэхүүн </a></li>
+            <li><a href="Барилгын ажлын цахим систем.html">Барилгын ажлын цахим систем</a></li>
+        </ul>
+       <label for="modal-toggle" class="login-btn">Нэвтрэх</label>
+
+<input type="checkbox" id="modal-toggle" class="modal-checkbox">
+
+<div class="modal-overlay">
+  <div class="modal-content">
+    <label for="modal-toggle" class="close-btn">&times;</label>
+    
+    <div class="modal-header">
+      <h2>НЭВТРЭХ</h2>
+      <p>Хэрэглэгчийн нэр, нууц үгээрээ нэвтэрнэ үү</p>
+    </div>
+
+    <form class="modal-form">
+      <div class="input-group">
+        <label>Хэрэглэгчийн нэр</label>
+        <input type="text" placeholder="И-мэйл эсвэл утасны дугаар">
+      </div>
+      <div class="input-group">
+        <label>Нууц үг</label>
+        <input type="password" placeholder="Нууц үгээ оруулна уу">
+      </div>
+      <button type="submit" class="submit-btn">Нэвтрэх</button>
+    </form>
+  </div>
+</div>
+        
+    </nav>
+
+    <main class="main-container">
+        <h2 class="section-title"> Мэдээ мэдээлэл</h2>
+         <div class="layout-grid">
+            <section class="news-wrapper">
+                <div class="featured-news">
+                    <a href="news-detail.html">
+                    <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\666993794_1233625932266612_1385746206719909637_n.jpg" alt="Гол мэдээ">
+                    <div class="featured-content">
+                        <span class="date">2026-03-10</span>
+                    </a>    
+                     
+                    </div>
+                    
+                </div>
+                
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мэдээний жагсаалт</title>
+    <style>
+        /* -----------------------------------------------------------
+           CSS ЗАГВАРУУД (Үүнийг тусад нь .css файл болгож болно)
+        ----------------------------------------------------------- */
+        
+        /* Хуудасны ерөнхий суурь */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 10px;
+        }
+
+        /* Мэдээний картуудыг багтаах контейнер (Торон бүтэц) */
+        .news-container {
+            display: grid;
+            /* Хэрэв дэлгэц том бол олон баганаар харуулна */
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Нэг мэдээний карт (Бүхэлдээ холбоос) */
+        .news-card {
+            background-color: #fff;
+            text-decoration: none; /* Утсан дээрх цэнхэр, доогуур зураасыг арилгах */
+            color: #333; /* Текстийн ерөнхий өнгө */
+            border-radius: 12px; /* Булангуудыг дугуйлах */
+            overflow: hidden; /* Зургийг булангаас илүү гаргахгүй байх */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Үл ялиг сүүдэр */
+            transition: all 0.3s ease; /* Хөдөлгөөний эффектүүдийг зөөлөн болгоно */
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Хулгана аваачих эсвэл дарах үед (Hover effect) */
+        .news-card:hover {
+            transform: translateY(-8px); /* Дээшээ бага зэрэг хөдөлнө */
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2); /* Сүүдэр нь тодорно */
+        }
+
+        /* Зургийн хэсэг (Картны дээд хэсэг) */
+        .news-image-wrapper {
+            position: relative; /* Огноог дотор нь байрлуулах суурь */
+            width: 100%;
+            height: 130px;
+            overflow: hidden;
+        }
+
+        /* Жинхэнэ зураг */
+        .news-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Зургийг сунгахгүй, цэвэрхэн тааруулна */
+            transition: transform 0.3s ease;
+        }
+        
+        /* Hover хийхэд зураг бага зэрэг томорно */
+        .news-card:hover .news-image-wrapper img {
+            transform: scale(1.05);
+        }
+
+        /* Зургийн доод талд байгаа огноо */
+        .news-card .date {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            background-color: rgba(0, 0, 0, 0.6); /* Хагас тунгалаг хар суурь */
+            color: white;
+            padding: 4px 10px;
+            font-size: 13px;
+            border-radius: 2px;
+        }
+
+        /* Текст байрлах доод хэсэг */
+        .news-content {
+            padding: 5px;
+            flex-grow: 1; /* Карт бүрийг ижил өндөртэй болгоно */
+        }
+
+        /* Мэдээний гарчиг */
+        .news-content h3 {
+            margin: 0;
+            font-size: 16px;
+            line-height: 1.4;
+            font-weight: bold;
+            display: -webkit-box;
+            -webkit-line-clamp: 2; /* Хамгийн ихдээ 2 мөр л харуулна */
+            -webkit-box-orient: vertical;
+            overflow: hidden; /* 2 мөрөөс илүү гарвал тасална */
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="news-container">
+        
+        <a href="news-detail-2.html" class="news-card">
+            <div class="news-image-wrapper">
+                <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\66.jpg" alt="Барилгын уулзалт">
+                <span class="date">2026-03-10</span>
+            </div>
+            <div class="news-content">
+                <h3>Монгол Улсад барилгын салбар үүсэж хөгжсөний 100 жил, Дорнод аймагт барилгын салбар үүсэж хөгжсөний 70 жилийн ой энэ онд тохиож байна. 
+Дорнод аймгийн ГХБХБГ, Барилгачдын холбооноос барилгын салбарт ажиллаж байсан 80 гаруй ахмадыг хүлээн авч уулзан, түүхт ойнуудыг тэмдэглэх өнгөрүүлэх төлөвлөгөө, аймгийн барилгын салбарын мэдээ мэдээллийг хүргэж, санал бодлыг нь сонссон байна. Мөн энэ үеэр Дорнод аймгийн Барилгачдын холбооны дэргэдэх “Ахмад барилгачдын зөвлөл”-ийг 9 хүний бүрэлдэхүүнтэйгээр байгуулж, Даргаар Б.Төмөрбаатар, нарийн бичгийн даргаар Р.Оюунжаргал нарыг сонгожээ.</h3>
+            </div>
+        </a>
+
+        <a href="news-detail-4.html" class="news-card">
+            <div class="news-image-wrapper">
+                <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\654237861_1223186909977181_451821599425855783_n.jpg" alt="НҮБ уулзалт">
+                <span class="date">2026-03-10</span>
+            </div>
+            <div class="news-content">
+                <h3>Дорнод аймгийн ГХБХБГ, Дорнод аймгийн Барилгачдын холбооноос “Барилгын салбарын ахмад барилгачидтай уулзах уулзалт”-ыг зохион байгууллаа. 
+Уулзалтад 80 гаруй ахмад барилгачид оролцож, ойн арга хэмжээний үйл ажиллагааны төлөвлөгөө, аймгийн барилгын салбарын мэдээлэлтэй танилцаж, санал хүсэлтээ илэрхийллээ.
+Уулзалтаар Дорнод аймгийн Барилгачдын холбооны дэргэдэх “Ахмад барилгачдын зөвлөл”-ийг 9 хүний бүрэлдэхүүнтэйгээр байгуулж, Даргаар Б.Төмөрбаатар, нарийн бичгийн даргаар Р.Оюунжаргал нарыг сонголоо.
+Дорнод аймгийн Барилга, бүтээн байгуулалтын ажлыг гал халуун залуу насандаа хийж гүйцэтгэж, хойч үедээ их өвийг үлдээсэн ахмад барилгачиддаа ойн баярын мэнд хүргэе.</h3>
+            </div>
+        </a>
+
+        <a href="news-detail-5.html" class="news-card">
+            <div class="news-image-wrapper">
+                <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\645788657_26535273862724421_52714805321073696_n.jpg" alt="МҮХАҮТ уулзалт">
+                <span class="date">2026-03-10</span>
+            </div>
+            <div class="news-content">
+                <h3>2025 оны ажил хөдөлмөрөө аймаг хот, төр засагтаа үнэлүүлэн шагнуулсан барилгын салбарын мундагууддаа амжилт хүсье.
+Хоосон талд хотыг босгож
+Холыг холбох замыг бүтээж
+Хотлын тав тухыг бий болгодог дэд бүтцийг цогцлоодог
+Бүтээн байгуулагчид нь та нар билээ.
+Гэр бүл, ажлын хамт олонд нь шинэ оны мэндийг Дорнод аймгийн Барилгачдын холбооны зүгээс тусгайлан хүргэе.
+Ажил үйлс нь өөдрөг байг ээ.</h3>
+            </div>
+        </a>
+
+    </div>
+
+</body>
+            </section>
+
+            <aside class="sidebar">
+                <div class="promo-banner">
+                    <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\656181513_1226615892967616_2744108561491632524_n.jpg" alt="Сурталчилгаа">
+                </div>
+               <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Square Social Sidebar</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* Үндсэн чингэлэг - Яг дөрвөлжин болгох хэсэг */
+        .social-sidebar-square {
+            position: fixed;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 45px; /* Өргөнийг тохируулах */
+            
+            /* Бөөрөнхийг бүрэн арилгах */
+            border-radius: 0 !important; 
+            
+            /* Хүрээ болон сүүдэр */
+            border: 1px solid #ddd;
+            border-right: none;
+            box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+            z-index: 9999;
+        }
+
+        /* Линк болон дүрсний загвар */
+        .social-item {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 50px; /* Дөрвөлжин харагдуулах өндөр */
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .social-item:hover {
+            background-color: #f5f5f5;
+        }
+
+        /* Дүрсний өнгөнүүд */
+        .fa-facebook-f { color: #1877F2; font-size: 18px; }
+        .fa-twitter { color: #1DA1F2; font-size: 18px; }
+        .fa-linkedin-in { color: #0077B5; font-size: 18px; }
+
+        /* Дүрс хоорондын саарал шугам */
+        .line-divider {
+            width: 70%;
+            height: 1px;
+            background-color: #eee;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="social-sidebar-square">
+        <a href="https://www.facebook.com/profile.php?id=100068576492961" class="social-item">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        
+        <div class="line-divider"></div>
+        
+        <a href="#" class="social-item">
+            <i class="fab fa-twitter"></i>
+        </a>
+        
+        <div class="line-divider"></div>
+        
+        <a href="#" class="social-item">
+            <i class="fab fa-linkedin-in"></i>
+        </a>
+    </div>
+
+</body>
+            </aside>
+        </div>
+    </main>
+
+<div style="width: 90%; padding: 30px 15; background-color: #fffdfd;">
+  
+  <div style="display: flex; flex-direction: row; justify-content: space-between; align-items: center; max-width: 1200px; margin:   0 auto; padding: 0 30px;">
+    
+   <div style="width: 90%; max-width: 1200px; padding: 25px 15px;  margin: -60px auto 30px auto; border-radius: 12px;  position: relative; z-index: 100;">
+  
+  <div style="display: flex; flex-direction: row; justify-content: space-between; align-items: center; padding: 0 20px;">
+    
+    <div style="flex: 1; border-right: 1px solid #eee; padding: 0 10px;">
+      <div style="font-size: 11px; font-weight: bold; color: #666; text-transform: uppercase;">Ган лист</div>
+      <div style="display: flex; align-items: baseline; gap: 8px; margin-top: 5px;">
+        <span style="font-size: 18px; font-weight: bold; color: #004a99;">25</span>
+        <span style="font-size: 13px; font-weight: bold; color: #2ecc71;">13.79 %</span>
+      </div>
+    </div>
+
+    <div style="flex: 1; border-right: 1px solid #eee; padding: 0 10px;">
+      <div style="font-size: 11px; font-weight: bold; color: #666; text-transform: uppercase;">Швеллер</div>
+      <div style="display: flex; align-items: baseline; gap: 8px; margin-top: 5px;">
+        <span style="font-size: 18px; font-weight: bold; color: #004a99;">4900</span>
+        <span style="font-size: 13px; font-weight: bold; color: #e74c3c;">575 %</span>
+      </div>
+    </div>
+
+    <div style="flex: 1; border-right: 1px solid #eee; padding: 0 10px;">
+      <div style="font-size: 11px; font-weight: bold; color: #666; text-transform: uppercase;">Цул бөөрөнхий</div>
+      <div style="display: flex; align-items: baseline; gap: 8px; margin-top: 5px;">
+        <span style="font-size: 18px; font-weight: bold; color: #004a99;">950</span>
+        <span style="font-size: 13px; font-weight: bold; color: #e74c3c;">6 %</span>
+      </div>
+    </div>
+
+    <div style="flex: 1; border-right: 1px solid #eee; padding: 0 10px;">
+      <div style="font-size: 11px; font-weight: bold; color: #666; text-transform: uppercase;">Катанка</div>
+      <div style="display: flex; align-items: baseline; gap: 8px; margin-top: 5px;">
+        <span style="font-size: 18px; font-weight: bold; color: #004a99;">820</span>
+        <span style="font-size: 13px; font-weight: bold; color: #2ecc71;">90.74 %</span>
+      </div>
+    </div>
+
+    <div style="flex: 1; padding: 0 10px;">
+      <div style="font-size: 11px; font-weight: bold; color: #666; text-transform: uppercase;">Арматура</div>
+      <div style="display: flex; align-items: baseline; gap: 8px; margin-top: 5px;">
+        <span style="font-size: 18px; font-weight: bold; color: #004a99;">1300</span>
+        <span style="font-size: 13px; font-weight: bold; color: #2ecc71;">46.72 %</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  </div>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>МБҮА Слайдер</title>
+    <style>
+        /* CSS ХЭСЭГ */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        .slider-wrapper {
+            position: relative;
+            width: 112%;
+            height: 400px;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+              background: linear-gradient(135deg, #0a4d2e 0%, #0d3b66 100%);
+            margin: top 5px; 0px;
+            margin-top: 40px
+        }
+
+        .slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .slide.active { opacity: 1; z-index: 1; }
+
+        /* Слайд 1-ийн загвар */
+        #slide1 {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('image_272036.jpg') center/cover;
+            /* Хэрэв зураг чинь харагдахгүй бол дээрх url-г шалгаарай */
+        }
+
+        /* Слайд 2-ын загвар */
+        #slide2 {
+            background: linear-gradient(135deg, #0a4d2e 0%, #0d3b66 100%);
+        }
+
+        .content {
+            max-width: 800px;
+            padding: 20px;
+            z-index: 2;
+        }
+
+        .main-title { font-size: 40px; font-weight: bold; margin: 10px 0; }
+        .green-text { color: #2ecc71; }
+
+        /* Удирдлагын цэгүүд */
+        .dots {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+            z-index: 10;
+        }
+
+        .dot {
+            width: 30px;
+            height: 4px;
+            background: rgba(255,255,255,0.3);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .dot.active { background: white; width: 50px; }
+    </style>
+</head>
+<body>
+
+<div class="slider-wrapper">
+    <div class="slide active" id="slide1">
+        
+       <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\473429597_122201080502204639_2815684327649122841_n.jpg" alt="" srcset="">    
+    </div>
+
+    <div class="slide" id="slide2">
+        <div class="content">
+            <p style="font-size: 14px; font-weight: bold;">Монголын Барилгын Үндэсний Ассоциаци</p>
+            <h1 class="main-title">CONSTRUCTION <span class="green-text">2026</span><br>MARKET FORUM</h1>
+            <p style="font-style: italic; font-size: 20px;">Тун удахгүй ...</p>
+        </div>
+    </div>
+
+    <div class="dots">
+        <div class="dot active" onclick="setSlide(0)"></div>
+        <div class="dot" onclick="setSlide(1)"></div>
+    </div>
+</div>
+
+<script>
+    /* JAVASCRIPT ХЭСЭГ */
+    let current = 0;
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+
+    function setSlide(index) {
+        // Бүх слайдыг нуух
+        slides.forEach(s => s.classList.remove('active'));
+        dots.forEach(d => d.classList.remove('active'));
+
+        // Сонгосон слайдыг гаргах
+        slides[index].classList.add('active');
+        dots[index].classList.add('active');
+        current = index;
+    }
+
+    function autoPlay() {
+        current = (current + 1) % slides.length;
+        setSlide(current);
+    }
+
+    // 4 секунд тутамд солигдоно
+    setInterval(autoPlay, 4000);
+</script>
+
+
+</body>
+
+</div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Gallery</title>
+    <style>
+        /* Суурь тохиргоо */
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* "Видео мэдээ" гарчиг - Яг зураг дээрх шиг цэнхэр өнгө */
+        .section-title {
+            color: #003366; 
+            font-size: 25px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            text-align: left;
+       
+        }
+
+        /* Сүлжээ - 3 баганаар зэрэгцүүлэх */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px; /* Видео хоорондын зай бага */
+        }
+
+        /* Видеоны хүрээ - Булангуудыг зөөлөн дугуйлах */
+        .video-card {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* 16:9 харьцаа */
+            height: 0;
+            border-radius: 10px; /* Зураг дээрх шиг дугуй булан */
+            overflow: hidden;
+            background-color: #000;
+        }
+
+        /* YouTube-ийн iframe-г контейнер дотор дүүргэх */
+        .video-card iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Утас болон таблет дээрх зохиомж */
+        @media (max-width: 900px) {
+            .video-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 600px) {
+            .video-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2 class="section-title">Видео мэдээ</h2>
+
+    <div class="video-grid">
+        
+        <div class="video-card">
+            <iframe src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\AQNRcpHc_HXjRT7FdhAfN5x7Dtlx1Nmn0IEQRzbUj3UBbGPDHnbqlaG7Xyk0ee7edWNYJ__m_S6HgPeGHJ-7WcdzTCnEglpynnla4rrpqs6sWp9UCIXDPbJxOiEkdGlX30DP0WeBlTc0RQiDLAXUg-CC-4h2LRmjbIC8KUg.mp4" allowfullscreen></iframe>
+        </div>
+
+        <div class="video-card">
+            <iframe src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\AQMdt2UM-Sfr5VLXYdesQMoWb6Ti847WCe6qXXoViWtrjFxwyQfYvOtnz44icHbVeZ-lShDebnAsDqXwvRueFkE.mp4" allowfullscreen></iframe>
+        </div>
+
+        <div class="video-card">
+            <iframe src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\AQO3xK8169P7tvhr1mP9cJhxRsOGQZFv40F_ruHvTF-lBx6aejmi_OKNq8XTBT9C7JQw1f8u37NDZrh8fQ-Jam2e.mp4" allowfullscreen></iframe>
+        </div>
+
+        <div class="video-card">
+            <iframe src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\AQOwalZalNovFUfQiemTQuURCRd44MbBfvv0dJjiS0AbXqoEZKBSCRaGwNvzzPWBrULW1zcT8lOswL46lywEUKE.mp4" allowfullscreen></iframe>
+        </div>
+
+        <div class="video-card">
+            <iframe src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\AQPBFpEJOdb2Q94uukmuKsuhsL7ToTua3OX6aRpzbilgLLg3S-sQK3Xgi4x5Wuqn_Adx45Riqh_kKRzxoKyScvY.mp4" allowfullscreen></iframe>
+        </div>
+
+        <div class="video-card">
+            <iframe src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\AQPHXgjhM71hJT2b48EMnFlxmhzMYmMY719pvHTAQHgZGsKAV0geFn2zMmO81Al-4tpIEbV1DMBU4zoTK4MJuEE.mp4" allowfullscreen></iframe>
+        </div>
+
+    </div>
+</div>
+</body>
+
+    <section class="membership-section">
+        <h2 class="section-title">Манай гишүүн байгууллагууд</h2>
+        <div class="logo-slider">
+            <div class="logo-track">
+                <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\386261393_297412866378606_8441486544483700918_n (1).jpg" alt="Logo">
+                <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\305882491_490433999758085_7987103382596442826_n.png" alt="Logo">
+                <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\286548561_541895700904692_6587169153188184330_n.jpg" alt="Logo">
+                <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\429761531_122120712068204639_7754197608200444907_n.jpg" alt="Logo">
+                <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\540666452_789202270289740_4194412269027227996_n.jpg" alt="Logo">
+                <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\386261393_297412866378606_8441486544483700918_n (1).jpg" alt="Logo">
+                <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\305882491_490433999758085_7987103382596442826_n.png" alt="Logo">
+                <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\286548561_541895700904692_6587169153188184330_n.jpg" alt="Logo">
+                <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\286548561_541895700904692_6587169153188184330_n.jpg" alt="Logo">
+                <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\429761531_122120712068204639_7754197608200444907_n.jpg" alt="Logo">
+            </div>
+        </div>
+
+        <h2 class="section-title">Гишүүнчлэлийн давуу тал</h2>
+
+        <input type="radio" name="slide-dot" id="dot-1" checked>
+        <input type="radio" name="slide-dot" id="dot-2">
+        <input type="radio" name="slide-dot" id="dot-3">
+
+        <div class="cards-container">
+            <div class="cards-track">
+                <div class="card">
+                    <div class="icon-box"><i class="fas fa-ad"></i></div>
+                    <h3>Реклам сурталчилгаа:</h3>
+                    <p>
+Ассоциациас телеклесен PR-ийн компанит ажилд оролцох, эрхлэн гаргах ном, сэтгүүл, веб сайт болон бусад мэдээллийн хэрэгслүүдээр реклам сурталчилгаагла 5-15% ийн хонгололттэй үнээр /гишүүнчлэлийн ант хамааран байршуулж олон нийтэд хүргэна</p>
+                </div>
+                <div class="card">
+                    <div class="icon-box"><i class="fas fa-comments"></i></div>
+                    <h3>Мэдээлэл, харилцаа холбоо:</h3>
+                    <p>Олон нийтийн болон аж ахуйн Байгууллагын хамтын ажиллагааны тухай мэдээ, мэдээл/луудийн жилийн үр дүнгийн тайлан, толовлогое, уйл ажиллагааны явцын мэдээтэй танилцах, Ассоциацийн гишүүдийн бүртгэлийн мадзяналд тулгуурлан еерийн компани болон зохион Байгуулж буй уйл ажиллагаа худалдаа, үйлчилгээний талаар мэдээ, мэдээллийг нийт гинуудад цаг алдалгүй хургак боломжоор хангана</p>
+                </div>
+                <div class="card">
+                    <div class="icon-box"><i class="fas fa-globe"></i></div>
+                    <h3>Гадаад харилцаа:</h3>
+                    <p>Олон улсын байгууллага, компаниудтай үйлдвэрлэл, худалдаа үйлчилгээ, шинжлэх ухаан техникийн хамтын ажиллагааны харилцаа холбоо тогтооход дэмжлэг авах, ассоциацийн шугамаар хесел, хелвиберт херение оруулах боломжийн тухай мэдээлэл авах, теслее херенге оруулагчдад танилцуулах, гадаад орнуудад зохион
+байгуулагдах барилгын үзэсгэлэн яармаг,
+танилцах аялал, техникийн семинарт хамрагдах.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-box"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Төр засгийн бодлого:</h3>
+                    <p>Барилга, хот байгуулалтын уйл ажиллагаатай. холбоотой бодлогын баримт бичиг, тесел хотолбор боловсруулахад персдийн уйл иалагалид нелерлох санал огох, ассоциацийн удирдах звалева, Бодлого ба мэргэжлийн хороодуудад нэр дэвшин ерселдех, бодлого боловсруулах үндэсний зөвлөл, ажлын хэсэгт салбарыг толоолон оролцох боломжоор кангагдана.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-box"><i class="fas fa-chart-line"></i></div>
+                    <h3>Хамтын ажиллагаа:</h3>
+                    <p>Ложилтан ба байгууллагад чиглэсэн сургалт зохион байгуулах, хуний неецийн бүрдүүлэлтэд туслах. дэлхийн компаниудтай орсолдохуйц чадвартай. Болоход дэмжлэг үзүүлна.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-box"><i class="fas fa-briefcase"></i></div>
+                    <h3>Дэмжлэг авах:</h3>
+                    <p>Ложилтан ба байгууллагад чиглэсэн сургалт зохион байгуулах, хуний неецийн бүрдүүлэлтэд туслах. дэлхийн компаниудтай орсолдохуйц чадвартай. Болоход дэмжлэг үзүүлна.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-box"><i class="fas fa-university"></i></div>
+                    <h3>Бодлогын зөвлөл:</h3>
+                    <p>Ассоциацийн удирдах зөвлөл болон бусад нэгжид ажиллаж, шийдвэр гаргах түвшинд оролцох.</p>
+                </div>
+            </div>
+        </div>
+
+    <div class="dots-wrapper">
+        <label for="dot-1" class="dot" id="l1"></label>
+        <label for="dot-2" class="dot" id="l2"></label>
+        <label for="dot-3" class="dot" id="l3"></label>
+    </div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+    new Swiper(".mySwiper", {
+        slidesPerView: 1,
+        spaceBetween: 30,
+        loop: true,
+        autoplay: { delay: 4000, disableOnInteraction: false },
+        pagination: { el: ".swiper-pagination", clickable: true },
+        breakpoints: {
+            768: { slidesPerView: 2 },
+            1024: { slidesPerView: 3 }
+        }
+    });
+</script>
+ 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>МБУА - Гүйдэг Слайдер</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+        .btn-login { background-color: #ffffff; color: white; padding: 8px 25px; border-radius: 20px; border: none; cursor: pointer; font-size: 13px; }
+        .news-swiper { width: 100%; height: auto; padding-bottom: 40px !important; }
+    </style>
+
+    <div class="container">
+        <section>
+            <h2>Нээлттэй цаг</h2>
+            <div class="swiper news-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide news-card">
+                        <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\481911046_2051769005305677_7551339487137607473_n.jpg" alt="News 1">
+                        <p class="date">2023-06-02</p>
+                    </div>
+                    <div class="swiper-slide news-card">
+                        <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\605989355_1160658866229986_3986611034783783174_n.jpg";  alt="News 2">
+                        <p class="date">2023-02-09</p>
+                    </div>
+                    <div class="swiper-slide news-card">
+                        <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\606381728_1160642592898280_7297092940966626215_n.jpg" alt="News 3">
+                        <p class="date">2023-02-17</p>
+                    </div>
+                    <div class="swiper-slide news-card">
+                        <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\482003348_2051758765306701_6876845546862665986_n.jpg" alt="News 4">
+                        <p class="date">2024-01-10</p>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+<script>
+
+        new Swiper(".news-swiper", {
+            slidesPerView: 3,
+            spaceBetween: 25,
+            loop: true,
+            autoplay: { delay: 3000 },
+            pagination: { el: ".swiper-pagination", clickable: true },
+            breakpoints: {
+                320: { slidesPerView: 1 },
+                768: { slidesPerView: 2 },
+                1024: { slidesPerView: 3 }
+            }
+        });
+
+        // Логоны слайдер
+        new Swiper(".partner-swiper", {
+            slidesPerView: 5,
+            spaceBetween: 30,
+            loop: true,
+            autoplay: { delay: 2000 },
+            pagination: { el: ".swiper-pagination", clickable: true },
+            breakpoints: {
+                320: { slidesPerView: 2 },
+                768: { slidesPerView: 3 },
+                1024: { slidesPerView: 5 }
+            }
+        });
+    </script> 
+
+    </div>
+    </div>
+<footer style="background:#1c3f7a;color:#fff;padding:40px 0 0;font-family:Arial,sans-serif;">
+  <div style="max-width:1200px;margin:0 auto;padding:0 30px;display:flex;gap:30px;align-items:flex-start;">
+
+        <!-- ЗҮҮН: барилгын зураг + газрын зураг -->
+        <div style="flex:0 0 370px;">
+        <div style="display:flex;width:100%;height:210px;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,0.15);">
+        <div style="flex:0 0 50%;overflow:hidden;">
+          <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\472714416_896626875966521_5871127043640617961_n.jpg" alt="МН Тауэр" style="width:100%;height:100%;object-fit:cover;" />
+        </div>
+        <div style="flex:0 0 50%;">
+          <iframe
+  src="https://www.openstreetmap.org/export/embed.html?bbox=114.520,48.060,114.560,48.085&layer=mapnik&marker=48.0724,114.5398"
+  width="100%" height="210" style="border:none;display:block;">
+</iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- ДУНД: лого + холбоо барих -->
+    <div style="flex:1;">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+        <img src="c:\Users\ASUS\Desktop\enhzul\Vebsite\high_quality_image-removebg-preview.png" alt="МБУА лого" style="width:52px;height:52px;" />
+        <div>
+          <div style="font-size:22px;font-weight:800;color:#fff;letter-spacing:1px;">МБУА</div>
+          <div style="font-size:9px;color:rgba(255,255,255,0.75);text-transform:uppercase;line-height:1.4;">
+            Монголын барилгын<br>үндэсний ассоциаци
+          </div>
+        </div>
+      </div>
+
+      <!-- Хаяг -->
+      <div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:10px;font-size:12.5px;color:rgba(255,255,255,0.88);line-height:1.5;">
+        <span style="color:#f5c518;font-size:10px;margin-top:4px;flex-shrink:0;">●</span>
+        <span>Монгол улс, Дорнод аймаг, Хэрлэн сум, 6-р баг, 118-р байр</span>
+      </div>
+
+      <div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:10px;font-size:12.5px;color:rgba(255,255,255,0.88);line-height:1.5;">
+        <span style="color:#f5c518;font-size:10px;margin-top:4px;flex-shrink:0;">●</span>
+        <div>
+          <div style="margin-bottom:4px;">МБУА ТББ-ын Ажлын алба 805, 806 тоот</div>
+          <div style="display:flex;align-items:center;gap:6px;font-size:12px;margin-bottom:3px;">📞 <span>70586666 &nbsp; 89019268</span></div>
+          <div style="display:flex;align-items:center;gap:6px;font-size:12px;margin-bottom:3px;">✉ <span>info@mnca.mn</span></div>
+        </div>
+      </div>
+
+      <!-- Зөвшөөрлийн хэлтэс 811 -->
+      <div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:10px;font-size:12.5px;color:rgba(255,255,255,0.88);line-height:1.5;">
+        <span style="color:#f5c518;font-size:10px;margin-top:4px;flex-shrink:0;">●</span>
+        <div>
+          <div style="margin-bottom:4px;">Барилгын үйл ажиллагаа тусгай зөвшөөрлийн хэлтэс 811 тоот</div>
+          <div style="display:flex;align-items:center;gap:6px;font-size:12px;margin-bottom:3px;">📞 <span>89019268</span></div>
+          <div style="display:flex;align-items:center;gap:6px;font-size:12px;margin-bottom:3px;">✉ <span>tzinfo@mnca.mn</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- БАРУУН: санал хүсэлтийн маягт -->
+    <div style="flex:0 0 280px;">
+      <div style="font-size:14px;font-weight:700;letter-spacing:1px;margin-bottom:14px;">САНАЛ ХҮСЭЛТ</div>
+      <input type="tel" placeholder="Утас"
+        style="width:100%;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.3);border-radius:5px;padding:10px 14px;color:#fff;font-size:13px;margin-bottom:10px;outline:none;display:block;" />
+      <input type="email" placeholder="Цахим хаяг"
+        style="width:100%;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.3);border-radius:5px;padding:10px 14px;color:#fff;font-size:13px;margin-bottom:10px;outline:none;display:block;" />
+      <textarea placeholder="Санал сэтгэгдэл"
+        style="width:100%;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.3);border-radius:5px;padding:10px 14px;color:#fff;font-size:13px;margin-bottom:10px;outline:none;display:block;height:90px;resize:none;"></textarea>
+      <div style="text-align:right;">
+        <button style="background:#2060b0;color:#fff;border:none;border-radius:6px;padding:9px 24px;font-size:13px;cursor:pointer;">Илгээх</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div style="text-align:center;font-size:12px;color:rgba(255,255,255,0.45);padding:16px 30px;margin-top:28px;border-top:1px solid rgba(255,255,255,0.12);">
+    © 2023. Зохиогчийн эрх хуулиар хамгаалагдсан
+  </div>
+</footer>
+<!-- ===== END FOOTER ===== -->
+
+</body>
+</html> 
+</html>
