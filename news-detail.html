@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дорнод аймгийн Барилгачдын Холбоо</title>
+    <link rel="stylesheet" href="news-detail.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="logo-container">
+            <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\high_quality_image-removebg-preview.png" alt="Дорнод аймгийн Барилгачдын Холбоо Лого" class="main-logo">
+            <div class="logo-text">
+                <h1>ДОРНОД АЙМГИЙН</h1>
+                <p>БАРИЛГАЧДЫН ХОЛБОО</p>
+            </div>
+        </div>
+        <div class="contact-info">
+            <div class="info-item">
+                <i class="fas fa-phone-alt"></i>
+                <span>+(976) 7011 1515</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-phone-alt"></i>
+                <span>+(976) 9444 4173</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@mnca.mn</span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="Нүүр.html">Нүүр</a></li>
+            <li><a href="Бидний тухай.html">Бидний тухай</a></li>
+            <li><a href="Мэдээ мэдээлэл.htm">Мэдээ, мэдээлэл</a></li>
+              <li><a href="Бүтээгдхүүн.html">Бүтээгдэхүүн </a></li>
+            <li><a href="Барилгын ажлын цахим систем.html">Барилгын ажлын цахим систем</a></li>
+        </ul>
+        <button class="login-btn">Нэвтрэх</button>
+    </nav>
+    
+    </div>
+    <div class="container">
+    <h1 class="news-title">БҮТЭЭН БАЙГУУЛАЛТЫН МАНЛАЙД</h1>
+
+    <img class="news-image"
+         src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\666993794_1233625932266612_1385746206719909637_n.jpg"
+         alt="Мэдээний зураг">
+
+    <div class="news-meta">
+        <a href="#" class="category">Салбарын мэдээ</a>
+        <span class="date">2026-03-10</span>
+    </div>
+
+    <div class="news-body">
+        <p>
+            Монголын барилгачдын Нэгдсэн холбооны Ерөнхийлөгч Ч.Наранбаатар Танд төрсөн өдрийн
+            гэгээн сайхан мэндийг өргөн дэвшүүлье.
+        </p>
+        <p>
+            Монгол Улсын барилгын салбарын хөгжил дэвшил, бүтээн байгуулалтын их үйлсийн төлөө
+            үнэнчээр зүтгэж, барилгачдынхаа эрх ашгийг хамгаалан, тэдний дуу хоолой болон манлайлан
+            ажиллаж буй Танд гүн талархал илэрхийлье. Таны хөдөлмөр, зүтгэл нь салбарын хөгжилд
+            үнэтэй хувь нэмэр оруулж, олон залуу мэргэжилтэнд үлгэр дуурайл болж байна.
+        </p>
+        <p>
+            Цаашдын ажил үйлс нь улам өргөжин тэлж, амжилт бүтээлээр дүүрэн байхын ерөөлийг өргөн
+            дэвшүүлье. Танд эрүүл энх, урт удаан нас, гэр бүлд нь аз жаргал, хамт олонд нь эв нэгдэл,
+            хөгжил дэвшлийг хүсэн ерөөе.
+        </p>
+        <p><strong>Хөгжлийн төлөө барилгачид ХАМТДАА!</strong></p>
+    </div>
+
+    <!-- ЗУРГУУД ТЕКСТИЙН ДООР -->
+    <div class="extra-images">
+        <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\666993794_1233625932266612_1385746206719909637_n.jpg" alt="Зураг 1" onclick="openModal(this.src)">
+        <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\661773961_1233625928933279_5187104173404240131_n.jpg" alt="Зураг 2" onclick="openModal(this.src)">
+    </div>
+
+    <!-- MODAL -->
+    <div class="modal" id="imgModal" onclick="closeModal()">
+        <span class="modal-close">✕</span>
+        <img class="modal-img" id="modalImg" src="" alt="Томруулсан зураг">
+    </div>
+
+    <!-- ТӨСТЭЙ МЭДЭЭ -->
+    <div class="related-section">
+        <h2 class="related-title">Төстэй мэдээ</h2>
+        <div class="related-grid">
+
+            <a href="news-detail.html" class="news-card">
+                <div class="card-img-wrap">
+                    <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\66.jpg" alt="Мэдээ 1">
+                </div>
+                <div class="card-meta">
+                    <span class="cat">Салбарын мэдээ</span>
+                    <span class="date">2026-03-10</span>
+                </div>
+                <p class="card-title">НҮБ-ын хөгжлийн хөтөлбөрийн үндэсний зөвлөхүүдтэй МБУА ТББ-ын удирдлага санал...</p>
+            </a>
+
+            <a href="news-detail.html" class="news-card">
+                <div class="card-img-wrap">
+                    <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\654237861_1223186909977181_451821599425855783_n.jpg" alt="Мэдээ 2">
+                </div>
+                <div class="card-meta">
+                    <span class="cat">Салбарын мэдээ</span>
+                    <span class="date">2026-03-10</span>
+                </div>
+                <p class="card-title">Open Week буюу байгууллагын 7 хоногийн аян-д МБУА ТББ-ын гишүүн байгуулага болох...</p>
+            </a>
+
+            <a href="news-detail.html" class="news-card">
+                <div class="card-img-wrap">
+                    <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\645788657_26535273862724421_52714805321073696_n.jpg" alt="Мэдээ 3">
+                </div>
+                <div class="card-meta">
+                    <span class="cat">Салбарын мэдээ</span>
+                    <span class="date">2026-03-10</span>
+                </div>
+                <p class="card-title">МУХАУТ-ын удирдах зөвлөлийн ээлжит хурал боллоо</p>
+            </a>
+
+        </div>
+
+      
+
+</div>
+
+<script>
+    function openModal(src) {
+        document.getElementById('modalImg').src = src;
+        document.getElementById('imgModal').classList.add('active');
+    }
+
+    function closeModal() {
+        document.getElementById('imgModal').classList.remove('active');
+    }
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') closeModal();
+    });
+</script>
+    </div>
+    </body>
+    
+<footer style="background:#1c3f7a;color:#fff;padding:40px 0 0;font-family:Arial,sans-serif;">
+  <div style="max-width:1200px;margin:0 auto;padding:0 30px;display:flex;gap:30px;align-items:flex-start;">
+
+        <!-- ЗҮҮН: барилгын зураг + газрын зураг -->
+        <div style="flex:0 0 370px;">
+        <div style="display:flex;width:100%;height:210px;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,0.15);">
+        <div style="flex:0 0 50%;overflow:hidden;">
+          <img src="c:\Users\DELL\Desktop\Aлс зурай ХХК Дадлага\enhzul\472714416_896626875966521_5871127043640617961_n.jpg" alt="МН Тауэр" style="width:100%;height:100%;object-fit:cover;" />
+        </div>
+        <div style="flex:0 0 50%;">
+          <iframe
+  src="https://www.openstreetmap.org/export/embed.html?bbox=114.520,48.060,114.560,48.085&layer=mapnik&marker=48.0724,114.5398"
+  width="100%" height="210" style="border:none;display:block;">
+</iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- ДУНД: лого + холбоо барих -->
+    <div style="flex:1;">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+        <img src="c:\Users\ASUS\Desktop\enhzul\Vebsite\high_quality_image-removebg-preview.png" alt="МБУА лого" style="width:52px;height:52px;" />
+        <div>
+          <div style="font-size:22px;font-weight:800;color:#fff;letter-spacing:1px;">МБУА</div>
+          <div style="font-size:9px;color:rgba(255,255,255,0.75);text-transform:uppercase;line-height:1.4;">
+            Монголын барилгын<br>үндэсний ассоциаци
+          </div>
+        </div>
+      </div>
+
+      <!-- Хаяг -->
+      <div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:10px;font-size:12.5px;color:rgba(255,255,255,0.88);line-height:1.5;">
+        <span style="color:#f5c518;font-size:10px;margin-top:4px;flex-shrink:0;">●</span>
+        <span>Монгол улс, Дорнод аймаг, Хэрлэн сум, 6-р баг, 118-р байр</span>
+      </div>
+
+      <div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:10px;font-size:12.5px;color:rgba(255,255,255,0.88);line-height:1.5;">
+        <span style="color:#f5c518;font-size:10px;margin-top:4px;flex-shrink:0;">●</span>
+        <div>
+          <div style="margin-bottom:4px;">МБУА ТББ-ын Ажлын алба 805, 806 тоот</div>
+          <div style="display:flex;align-items:center;gap:6px;font-size:12px;margin-bottom:3px;">📞 <span>70586666 &nbsp; 89019268</span></div>
+          <div style="display:flex;align-items:center;gap:6px;font-size:12px;margin-bottom:3px;">✉ <span>info@mnca.mn</span></div>
+        </div>
+      </div>
+
+      <!-- Зөвшөөрлийн хэлтэс 811 -->
+      <div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:10px;font-size:12.5px;color:rgba(255,255,255,0.88);line-height:1.5;">
+        <span style="color:#f5c518;font-size:10px;margin-top:4px;flex-shrink:0;">●</span>
+        <div>
+          <div style="margin-bottom:4px;">Барилгын үйл ажиллагаа тусгай зөвшөөрлийн хэлтэс 811 тоот</div>
+          <div style="display:flex;align-items:center;gap:6px;font-size:12px;margin-bottom:3px;">📞 <span>89019268</span></div>
+          <div style="display:flex;align-items:center;gap:6px;font-size:12px;margin-bottom:3px;">✉ <span>tzinfo@mnca.mn</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- БАРУУН: санал хүсэлтийн маягт -->
+    <div style="flex:0 0 280px;">
+      <div style="font-size:14px;font-weight:700;letter-spacing:1px;margin-bottom:14px;">САНАЛ ХҮСЭЛТ</div>
+      <input type="tel" placeholder="Утас"
+        style="width:100%;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.3);border-radius:5px;padding:10px 14px;color:#fff;font-size:13px;margin-bottom:10px;outline:none;display:block;" />
+      <input type="email" placeholder="Цахим хаяг"
+        style="width:100%;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.3);border-radius:5px;padding:10px 14px;color:#fff;font-size:13px;margin-bottom:10px;outline:none;display:block;" />
+      <textarea placeholder="Санал сэтгэгдэл"
+        style="width:100%;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.3);border-radius:5px;padding:10px 14px;color:#fff;font-size:13px;margin-bottom:10px;outline:none;display:block;height:90px;resize:none;"></textarea>
+      <div style="text-align:right;">
+        <button style="background:#2060b0;color:#fff;border:none;border-radius:6px;padding:9px 24px;font-size:13px;cursor:pointer;">Илгээх</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div style="text-align:center;font-size:12px;color:rgba(255,255,255,0.45);padding:16px 30px;margin-top:28px;border-top:1px solid rgba(255,255,255,0.12);">
+    © 2023. Зохиогчийн эрх хуулиар хамгаалагдсан
+  </div>
+</footer>
+<!-- ===== END FOOTER ===== -->
+
+</body>
+</html> 
+</html>
